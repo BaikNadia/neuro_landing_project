@@ -39,8 +39,8 @@ window.addEventListener('DOMContentLoaded', () => {
     const heroTitle = document.querySelector('.hero-title');
 
     if (heroTitle) {
-        // Запускаем анимацию через 300 миллисекунд (0.3 сек),
-        // чтобы браузер успел отрисовать начальное состояние
+        // Небольшая задержка (300 мс), чтобы текст успел
+        // отрисоваться в исходном (далеком) положении, а затем вылетел
         setTimeout(() => {
             heroTitle.classList.add('animate-in');
         }, 300);
