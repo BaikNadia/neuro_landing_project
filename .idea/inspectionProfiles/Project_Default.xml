@@ -1,0 +1,49 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <value>
+          <list size="8">
+            <item index="0" class="java.lang.String" itemvalue="mypy_extensions" />
+            <item index="1" class="java.lang.String" itemvalue="pathspec" />
+            <item index="2" class="java.lang.String" itemvalue="platformdirs" />
+            <item index="3" class="java.lang.String" itemvalue="pytokens" />
+            <item index="4" class="java.lang.String" itemvalue="black" />
+            <item index="5" class="java.lang.String" itemvalue="aiogram" />
+            <item index="6" class="java.lang.String" itemvalue="djangorestframework" />
+            <item index="7" class="java.lang.String" itemvalue="django_filters" />
+          </list>
+        </value>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="datetime.*" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="VulnerableLibrariesLocal" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="isIgnoringEnabled" value="true" />
+      <option name="ignoredModules">
+        <list>
+          <option value="test_task" />
+          <option value="test_task" />
+        </list>
+      </option>
+      <option name="ignoredPackages">
+        <list>
+          <option value="null:djangorestframework:3.14.0" />
+          <option value="null:djangorestframework-simplejwt:5.3.0" />
+        </list>
+      </option>
+      <option name="ignoredReasons">
+        <list>
+          <option value="Not exploitable" />
+          <option value="Not exploitable" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
