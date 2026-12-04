@@ -5,12 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BaikNadia — Нейрографика, Нейровизуал, Сайты</title>
     <link rel="stylesheet" href="css/style.css">
+    <!-- Подключаем шрифт Inter для красоты (опционально) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <!-- 1. Навигация (фиксированная, с логотипом-инициалами) -->
+    <!-- 1. Навигация (фиксированная) -->
     <nav class="navbar">
-        <div class="logo">BaikNadia</div> <!-- BaikNadia -->
+        <div class="logo">BaikNadia</div>
         <ul class="nav-links">
             <li><a href="#works">Работы</a></li>
             <li><a href="#services">Услуги</a></li>
@@ -18,22 +22,35 @@
         </ul>
     </nav>
 
-    <!-- 2. Hero-секция: главный экран -->
+    <!-- 2. Hero-секция с 3D-анимацией -->
     <header class="hero">
-        <h1>Создаю сайты и нейровизуал, который работает на вас</h1>
+        <div class="hero-3d-container">
+            <h1 class="hero-title">Создаю сайты и нейровизуал, который работает</h1>
+        </div>
         <p>Лендинги, нейрографика, клипы и рилсы для экспертов и брендов</p>
         <a href="#contact" class="btn-primary">Обсудить проект</a>
     </header>
 
-    <!-- 3. Секция "Обо мне / Услуги" (Bento Grid) -->
+    <!-- 3. Секция "Услуги" (Bento Grid) -->
     <section id="services" class="bento-section">
         <h2>Что я делаю</h2>
         <div class="bento-grid">
-            <!-- Карточки: Сайты, Нейрографика, Нейровизуал, Reels -->
-            <div class="bento-card">Создание сайтов и лендингов</div>
-            <div class="bento-card">Нейрографика на заказ</div>
-            <div class="bento-card">Нейровизуал для соцсетей</div>
-            <div class="bento-card">Клипы и Reels</div>
+            <div class="bento-card">
+                <h3>Создание сайтов</h3>
+                <p>Лендинги под ключ</p>
+            </div>
+            <div class="bento-card">
+                <h3>Нейрографика</h3>
+                <p>Трансформация смыслов</p>
+            </div>
+            <div class="bento-card">
+                <h3>Нейровизуал</h3>
+                <p>Визуал для соцсетей</p>
+            </div>
+            <div class="bento-card">
+                <h3>Клипы и Reels</h3>
+                <p>Монтаж и динамика</p>
+            </div>
         </div>
     </section>
 
@@ -41,8 +58,7 @@
     <section id="works" class="works-section">
         <h2>Мои работы</h2>
         <div class="gallery">
-            <!-- Сюда вставите <img src="images/..." alt="..."> -->
-            <!-- Пока используйте заглушки, потом замените -->
+            <!-- Замените заглушки на ваши реальные картинки из папки images -->
             <div class="work-item"><img src="images/placeholder1.jpg" alt="Пример нейрографики"></div>
             <div class="work-item"><img src="images/placeholder2.jpg" alt="Пример сайта"></div>
             <div class="work-item"><img src="images/placeholder3.jpg" alt="Пример нейровизуала"></div>
@@ -54,10 +70,10 @@
         <h2>Давайте создадим что-то стоящее</h2>
         <p>Напишите мне в удобной соцсети:</p>
         <div class="social-links">
-            <a href="https://t.me/baikova_AI" target="_blank">Telegram</a>
-            <a href="https://instagram.com/nadia.baikoff" target="_blank">Instagram*</a>
-            <a href="https://vk.ru/baiknadia" target="_blank">VK</a>
-            <a href="mailto:baikowa.nadia@yandex.ru">Email</a>
+            <!-- Замените ссылки на свои -->
+            <a href="https://t.me/ваш_ник" target="_blank">Telegram</a>
+            <a href="https://vk.com/ваш_ник" target="_blank">VK</a>
+            <a href="mailto:ваша@почта.ru">Email</a>
         </div>
     </section>
 
